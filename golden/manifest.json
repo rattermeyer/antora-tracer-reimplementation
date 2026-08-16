@@ -1,0 +1,17 @@
+{
+  "antoraTracerVersion": "0.17.0",
+  "antoraTracerRef": "v0.17.0",
+  "generatedAt": "2026-08-16T15:41:42.134Z",
+  "matrices": [
+    "requirements-to-design",
+    "design-to-implementation",
+    "requirements-to-tests",
+    "usecases-to-requirements",
+    "process-to-product",
+    "process-to-design"
+  ],
+  "itemCount": 165,
+  "relationshipCount": 166,
+  "validationErrors": 0,
+  "validationWarnings": 0
+}

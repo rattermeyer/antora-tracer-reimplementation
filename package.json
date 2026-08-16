@@ -1,0 +1,10 @@
+{
+  "name": "antora-tracer-reimplementation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Harness and oracle for reimplementing a requirements traceability extension from its requirements specification",
+  "dependencies": {
+    "antora-tracer": "0.17.0"
+  }
+}

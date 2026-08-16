@@ -1,0 +1,51 @@
+{
+  "name": "process-to-design",
+  "rows": [
+    "REQ-131",
+    "REQ-132",
+    "REQ-133",
+    "REQ-134",
+    "PRQ-001",
+    "PRQ-002",
+    "PRQ-003",
+    "PRQ-004",
+    "PRQ-005",
+    "PRQ-006",
+    "Coverage: 60.0%"
+  ],
+  "columns": [
+    "design"
+  ],
+  "covered": [
+    [
+      "PRQ-001",
+      "design",
+      "ARC-031"
+    ],
+    [
+      "PRQ-002",
+      "design",
+      "ARC-031"
+    ],
+    [
+      "PRQ-003",
+      "design",
+      "ARC-031"
+    ],
+    [
+      "PRQ-004",
+      "design",
+      "ARC-033"
+    ],
+    [
+      "PRQ-005",
+      "design",
+      "ARC-031"
+    ],
+    [
+      "PRQ-006",
+      "design",
+      "ARC-031"
+    ]
+  ]
+}

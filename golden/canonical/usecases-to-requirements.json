@@ -1,0 +1,55 @@
+{
+  "name": "usecases-to-requirements",
+  "rows": [
+    "UC-001",
+    "UC-002",
+    "UC-004",
+    "UC-005",
+    "UC-006",
+    "UC-007",
+    "UC-008",
+    "UC-009",
+    "UC-010",
+    "Coverage: 77.8%"
+  ],
+  "columns": [
+    "requirement"
+  ],
+  "covered": [
+    [
+      "UC-001",
+      "requirement",
+      "REQ-056"
+    ],
+    [
+      "UC-004",
+      "requirement",
+      "REQ-110"
+    ],
+    [
+      "UC-005",
+      "requirement",
+      "REQ-037"
+    ],
+    [
+      "UC-006",
+      "requirement",
+      "REQ-083"
+    ],
+    [
+      "UC-007",
+      "requirement",
+      "REQ-109"
+    ],
+    [
+      "UC-009",
+      "requirement",
+      "REQ-051"
+    ],
+    [
+      "UC-010",
+      "requirement",
+      "REQ-136"
+    ]
+  ]
+}

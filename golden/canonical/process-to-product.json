@@ -1,0 +1,36 @@
+{
+  "name": "process-to-product",
+  "rows": [
+    "REQ-131",
+    "REQ-132",
+    "REQ-133",
+    "REQ-134",
+    "PRQ-001",
+    "PRQ-002",
+    "PRQ-003",
+    "PRQ-004",
+    "PRQ-005",
+    "PRQ-006",
+    "Coverage: 30.0%"
+  ],
+  "columns": [
+    "requirement"
+  ],
+  "covered": [
+    [
+      "PRQ-002",
+      "requirement",
+      "REQ-087"
+    ],
+    [
+      "PRQ-004",
+      "requirement",
+      "REQ-072"
+    ],
+    [
+      "PRQ-006",
+      "requirement",
+      "REQ-060"
+    ]
+  ]
+}
