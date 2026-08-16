@@ -12,6 +12,7 @@ The question: can a complete, working tool be rebuilt from a formal requirements
 - `harness/` — setup, golden generation, normalization, comparison
 - `fixtures/antora-tracer/` — the example site (cloned by `setup.sh`, reference implementation stripped)
 - `implementation/` — where the reimplementation is built (created by you / the LLM)
+- `results/` — run-log template; record each run (model, settings, outcome)
 
 ## Prerequisites
 
@@ -27,7 +28,11 @@ node harness/generate-golden.mjs         # generate the oracle into golden/
 
 ## Reimplement
 
+This requires an **agent with shell access** — a pure chat model cannot read the fixture, build the project, or run the harness.
+
 Hand `prompt.md` to an LLM together with `requirements/spec.adoc`, or run an agent in this repository. Build the tool in `implementation/`.
+
+Record each run: copy `results/run-template.md` to `results/<date>-<model>.md` and fill it in. The model and its settings are part of the result.
 
 ## Validate
 
