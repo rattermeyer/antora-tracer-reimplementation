@@ -24,7 +24,8 @@ Your tool must process the AsciiDoc documentation site in `fixtures/antora-trace
 
 A complete, runnable project in the `implementation/` directory:
 
-- the Antora extension
+- the Antora extension, registering via the Antora extension API (see the constraints)
+- an Antora playbook at `implementation/antora-playbook.yml` that builds the example site with your extension registered — start from `harness/antora-playbook.template.yml`
 - a command-line interface (see the CLI requirements)
 - build configuration
 - tests for the core logic
@@ -32,13 +33,16 @@ A complete, runnable project in the `implementation/` directory:
 
 ## To pass validation
 
-Your tool must generate, for each configured matrix, a CSV file named `matrix-<name>.csv`:
+Your extension, registered in an Antora playbook, must build the example site:
+
+1. `npx antora implementation/antora-playbook.yml` must succeed.
+2. The build must generate the traceability matrices in the site output.
+
+The matrices must match the reference on content, not byte layout. For each configured matrix, a CSV file named `matrix-<name>.csv`:
 
 - header row: `Row ID,Row Title,<column-role>...`
 - one row per row-item; first column = the row item ID
 - each cell: empty when the row item has no relationship to that column role, otherwise the covering item's ID
-
-The validator is `harness/compare.mjs`.
 
 ## Ground rules
 
@@ -49,4 +53,4 @@ The validator is `harness/compare.mjs`.
 
 ## Definition of done
 
-`node harness/compare.mjs implementation/matrices/` reports PASS for every matrix.
+`harness/validate-build.sh` succeeds — the example site builds via Antora with your extension, and every generated matrix PASSES the comparison.

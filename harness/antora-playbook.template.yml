@@ -1,0 +1,34 @@
+# Antora playbook for building the example site with the reimplementation.
+#
+# Copy this to implementation/antora-playbook.yml and replace the
+# REPLACE_ME_WITH_YOUR_EXTENSION placeholder with your extension's
+# registration (the `require` path to your built extension plus your
+# config options).
+#
+# The build must succeed and generate the traceability matrices.
+# See harness/validate-build.sh.
+
+site:
+  title: Self-Traceability Example
+  start_page: tracer::index.adoc
+
+content:
+  sources:
+    - url: ../fixtures/antora-tracer
+      start_path: examples/tracer
+      branches: HEAD
+
+asciidoc:
+  extensions:
+    - asciidoctor-kroki
+
+antora:
+  extensions:
+    - REPLACE_ME_WITH_YOUR_EXTENSION
+
+ui:
+  bundle:
+    url: https://github.com/rattermeyer/antora-ui-conemso/releases/download/v1.1.3/ui-bundle.zip
+
+output:
+  dir: ./public

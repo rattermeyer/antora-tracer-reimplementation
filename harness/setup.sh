@@ -22,6 +22,14 @@ rm -rf \
   fixtures/antora-tracer/examples/run-example.js \
   fixtures/antora-tracer/examples/tracer/modules/ROOT/attachments/traceability
 
+echo "Re-initializing a clean git repo (example site only) so Antora can use it as a content source ..."
+(
+  cd fixtures/antora-tracer
+  git init -q
+  git add -A
+  git -c user.email=harness@local -c user.name=harness commit -q -m "example site snapshot"
+)
+
 echo "Installing reference tool antora-tracer@$VERSION ..."
 npm install --no-audit --no-fund --save-exact "antora-tracer@$VERSION" >/dev/null
 
